@@ -17,6 +17,49 @@
 				<integer>0</integer>
 				<key>modifiersubtext</key>
 				<string></string>
+				<key>sourceoutputuid</key>
+				<string>ab6a7e7d-b717-470a-b85e-117e5bc1f932</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>91B179A3-BB5E-4BBF-93DF-21464F07AE2C</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>fec0a686-e950-4ca4-9fbd-79be33bcbc64</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>2CE6C410-EF4B-4320-B46A-4EBF29CB33BD</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>fec0a686-e950-4ca4-9fbd-79be33bcbc64</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>fe30e06a-f984-4bc4-9cd1-5e7da1e7288d</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>8c5810ee-bcfe-47bc-abaa-21f2e1bfc4cf</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>ab6a7e7d-b717-470a-b85e-117e5bc1f932</string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
@@ -327,8 +370,34 @@
 				<false/>
 			</dict>
 		</array>
+		<key>783dada6-a2d6-49f8-9666-6f1517c80ee3</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>ab0d92e3-59d5-4c38-b868-6594cbb5f0de</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 		<key>A310CC38-79EF-4DB7-9968-D68D2AC3A800</key>
 		<array/>
+		<key>ab0d92e3-59d5-4c38-b868-6594cbb5f0de</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>fe30e06a-f984-4bc4-9cd1-5e7da1e7288d</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 		<key>B0698628-A4D6-43F6-89B9-D1B75D8734DE</key>
 		<array>
 			<dict>
@@ -1910,6 +1979,142 @@ function run(argv) {
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>availableviaurlhandler</key>
+				<true/>
+				<key>triggerid</key>
+				<string>timer_fired_menu</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.external</string>
+			<key>uid</key>
+			<string>783dada6-a2d6-49f8-9666-6f1517c80ee3</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>2</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string></string>
+				<key>script</key>
+				<string>./timer_fired_options.js</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>timer_fired_options.js</string>
+				<key>subtext</key>
+				<string></string>
+				<key>title</key>
+				<string></string>
+				<key>type</key>
+				<integer>8</integer>
+				<key>withspace</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>ab0d92e3-59d5-4c38-b868-6594cbb5f0de</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>conditions</key>
+				<array>
+					<dict>
+						<key>inputstring</key>
+						<string>{query}</string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string>snooze</string>
+						<key>outputlabel</key>
+						<string>snooze</string>
+						<key>uid</key>
+						<string>ab6a7e7d-b717-470a-b85e-117e5bc1f932</string>
+					</dict>
+				</array>
+				<key>elselabel</key>
+				<string>dismiss</string>
+				<key>hideelse</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.conditional</string>
+			<key>uid</key>
+			<string>fe30e06a-f984-4bc4-9cd1-5e7da1e7288d</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>./snooze_timer.sh</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>snooze_timer.sh</string>
+				<key>type</key>
+				<integer>8</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>8c5810ee-bcfe-47bc-abaa-21f2e1bfc4cf</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>externaltriggerid</key>
+				<string>timer_fired_menu</string>
+				<key>passinputasargument</key>
+				<false/>
+				<key>passvariables</key>
+				<true/>
+				<key>workflowbundleid</key>
+				<string>self</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.callexternaltrigger</string>
+			<key>uid</key>
+			<string>fec0a686-e950-4ca4-9fbd-79be33bcbc64</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
 	</array>
 	<key>readme</key>
 	<string># Timer workflow
@@ -2520,6 +2725,27 @@ function run(argv) {
 			<string>checkbox</string>
 			<key>variable</key>
 			<string>sound_notification</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>8m</string>
+				<key>placeholder</key>
+				<string></string>
+				<key>required</key>
+				<true/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string></string>
+			<key>label</key>
+			<string>Snooze duration</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>snooze_duration</string>
 		</dict>
 	</array>
 	<key>version</key>
